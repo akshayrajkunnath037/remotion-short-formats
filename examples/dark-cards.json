@@ -1,0 +1,21 @@
+{
+  "kicker": "STOP EDITING BY HAND",
+  "titleLines": [
+    "FREE TOOLS",
+    "THAT DO",
+    "THE WORK"
+  ],
+  "accent": "#a3e635",
+  "chapters": [
+    {
+      "name": "Scraper",
+      "stat": 100,
+      "unit": "% automated",
+      "line": "pulls clean data from any page",
+      "accent": "#a3e635",
+      "emoji": "🕷️"
+    }
+  ],
+  "closingLine": "Which one would you try first?",
+  "ctaText": "▶ Subscribe"
+}

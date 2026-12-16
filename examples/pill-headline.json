@@ -1,0 +1,25 @@
+{
+  "kicker": "IMAGINE IF…",
+  "pills": [
+    {
+      "text": "your channel",
+      "bg": "#171717",
+      "color": "#fde047"
+    },
+    {
+      "text": "runs itself",
+      "bg": "white",
+      "color": "#171717"
+    }
+  ],
+  "checklist": [
+    "Script written",
+    "Video rendered",
+    "Posted on time"
+  ],
+  "sectionTitle": "THE TWIST",
+  "sectionLine": "it is all just code",
+  "stamp": "DONE ✓",
+  "closingLine": "Which format would you pick?",
+  "ctaText": "▶ Subscribe"
+}

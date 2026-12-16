@@ -1,0 +1,39 @@
+{
+  "kicker": "IMAGINE IF…",
+  "pills": [
+    {
+      "text": "⚡ steady energy",
+      "bg": "#171717",
+      "color": "#fde047"
+    },
+    {
+      "text": "all day",
+      "bg": "white",
+      "color": "#171717"
+    },
+    {
+      "text": "no crash",
+      "bg": "#f87171"
+    }
+  ],
+  "chapters": [
+    {
+      "name": "Eggs",
+      "stat": 6,
+      "unit": "g protein",
+      "line": "keeps you full for hours",
+      "accent": "#ea580c",
+      "emoji": "🥚"
+    },
+    {
+      "name": "Bananas",
+      "stat": 92,
+      "unit": "% steady lift",
+      "line": "no slump",
+      "accent": "#ca8a04",
+      "emoji": "🍌"
+    }
+  ],
+  "closingLine": "Which one first?",
+  "ctaText": "▶ Subscribe"
+}

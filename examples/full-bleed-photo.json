@@ -1,0 +1,30 @@
+{
+  "headlineLines": [
+    "2 FIGS,",
+    "REGULAR",
+    "DIGESTION"
+  ],
+  "accent": "#fda4af",
+  "statPill": "2.9g fibre / 100g",
+  "subline": "feeds your gut, keeps you fuller",
+  "sectionKicker": "FRESH FIGS",
+  "sectionTitle": "MORE THAN\nSWEET",
+  "rows": [
+    {
+      "stat": "232mg potassium",
+      "line": "supports healthy blood pressure",
+      "color": "#fda4af"
+    },
+    {
+      "stat": "only 74 calories",
+      "line": "per 100g, sweet and soft",
+      "color": "#86efac"
+    }
+  ],
+  "closingKicker": "BUT WAIT — DRIED",
+  "closingTitle": "SUGAR\nCONCENTRATES",
+  "stamp": "SMALL PORTIONS",
+  "question": "Fresh or dried —\nwhich would you choose?",
+  "ctaText": "▶ Subscribe",
+  "imageUrl": "https://example.com/your-photo.jpg"
+}
